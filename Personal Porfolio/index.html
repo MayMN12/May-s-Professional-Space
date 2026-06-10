@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daisy May's Space</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- favicon -->
+    <link rel="icon" type="image/webp" href="sunglasses.webp">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=MedievalSharp&display=swap" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80">
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold medievalsharp-regular" id="navbar-name" href="#"><i class="far fa-laugh-wink" style="font-size: larger; font-weight: bold;"></i> May Myat Noe Aung</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education-experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#languages">Languages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">Activities</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-sm px-3 text-white" href="#resume">Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section position-relative text-center py-5 overflow-hidden">
+        <!-- Live Starfield Canvas Layer -->
+        <canvas id="galaxy-canvas" class="position-absolute top-0 left-0 w-100 h-100"></canvas>
+        
+        <div class="container position-relative" style="z-index: 2;">
+            <h1 class="display-3 fw-bold text-dark"> Hello! </h1>
+            <h1 class="display-3 fw-bold text-dark">I'm <span id="typing-text" class="typing-text-font"></span><span class="cursor">&nbsp;</span></h1>
+            <p class="lead text-muted my-4">Welcome to my professional space. Explore my journey, skills, and achievements.</p>
+            <a href="#about" class="btn btn-lg shadow px-4 text-white">Learn More <i class="fas fa-arrow-down ms-2"></i></a>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5">
+        <div class="container py-4">
+            <h2 class="section-title">About Me</h2>
+            <div class="row g-4 align-items-center">
+                
+                <!-- Irregular Profile Image Container -->
+                <div class="col-md-5 col-lg-3 text-center mb-4 mb-md-0">
+                    <div class="profile-blob-wrapper mx-auto">
+                        <img src="profile_image.jpeg" alt="Profile Picture" class="profile-blob-img">
+                    </div>
+                </div>
+
+                <!-- Introduction Text Block -->
+                <div class="col-md-7 col-lg-5" id="about-intro">
+                    <!-- Dynamic Introduction Content from app.js -->
+                </div>
+
+                <!-- Personal Info Card Layout -->
+                <div class="col-12 col-lg-4">
+                    <div class="p-4 rounded shadow-sm bg-light-card border">
+                        <h3 class="h5 fw-bold mb-3 text-dark">Personal Info</h3>
+                        <ul class="list-unstyled lh-lg m-0" id="personal-info-list">
+                            <!-- Dynamic Personal Data List from app.js -->
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education-experience" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <h2 class="section-title">Education</h2>
+                    <div id="education-timeline" class="d-grid gap-4 custom-timeline">
+                        </div>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-title">Experience</h2>
+                    <div id="experience-timeline" class="d-grid gap-4 custom-timeline">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section id="skills-languages" class="py-5">
+        <div class="container py-4">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div id="skills-container" class="d-grid gap-3">
+                        </div>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-title">Languages</h2>
+                    <div id="languages-container" class="d-grid gap-3">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container py-4">
+            <h2 class="section-title mb-4">Skills & Expertise</h2>
+            <!-- Changes grid to 2 columns on desktop for better individual skill spacing -->
+            <div id="skills-container" class="row row-cols-1 row-cols-md-2 g-4 gx-md-5">
+                <!-- JavaScript will inject individual skills here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section id="languages" class="py-5 bg-light"> <!-- Added bg-light for visual separation -->
+        <div class="container py-4">
+            <h2 class="section-title mb-4">Languages</h2>
+            <div id="languages-container" class="row row-cols-1 row-cols-md-2 g-4 gx-md-5">
+                <!-- JavaScript will inject languages here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-5">
+        <div class="container py-4">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <h2 class="section-title">Awards</h2>
+                    <div id="awards-container" class="d-grid gap-4 custom-timeline">
+                        </div>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-title">Activities</h2>
+                    <div id="activities-container" class="d-grid gap-4 custom-timeline">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="py-5 bg-dark text-white text-center">
+        <div class="container py-5">
+            <h2 class="fw-bold mb-3">Ready to see the full picture?</h2>
+            <p class="text-secondary mb-4">Download my comprehensive resume directly from Google Drive.</p>
+            <a href="#" id="resume-link" target="_blank" class="btn btn-lg px-5 shadow">
+                <i class="fas fa-file-download me-2"></i> Download Resume
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-center text-secondary py-4 border-top border-secondary">
+        <p class="m-0 small">&copy; 2026 Personal Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
