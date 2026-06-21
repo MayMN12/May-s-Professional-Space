@@ -17,6 +17,7 @@
 </head>
 <body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80">
 
+    <!-- Nav bar -->
     <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold medievalsharp-regular" id="navbar-name" href="#"><i class="far fa-laugh-wink" style="font-size: larger; font-weight: bold;"></i> May Myat Noe Aung</a>
@@ -28,6 +29,7 @@
                     <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="#education-experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#languages">Languages</a></li>
                     <li class="nav-item"><a class="nav-link" href="#achievements">Activities</a></li>
                     <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-sm px-3 text-white" href="#resume">Resume</a></li>
@@ -36,15 +38,63 @@
         </div>
     </nav>
 
+    <!-- Intro section -->
     <header class="hero-section position-relative text-center py-5 overflow-hidden">
         <!-- Live Starfield Canvas Layer -->
         <canvas id="galaxy-canvas" class="position-absolute top-0 left-0 w-100 h-100"></canvas>
         
-        <div class="container position-relative" style="z-index: 2;">
-            <h1 class="display-3 fw-bold text-dark"> Hello! </h1>
-            <h1 class="display-3 fw-bold text-dark">I'm <span id="typing-text" class="typing-text-font"></span><span class="cursor">&nbsp;</span></h1>
-            <p class="lead text-muted my-4">Welcome to my professional space. Explore my journey, skills, and achievements.</p>
-            <a href="#about" class="btn btn-lg shadow px-4 text-white">Learn More <i class="fas fa-arrow-down ms-2"></i></a>
+
+        <div class="container position-relative" style="z-index:2;">
+            <div class="row align-items-center min-vh-100">
+
+                <!-- Left Side -->
+                <div class="col-lg-7 text-lg-start text-center">
+
+                    <h1 class="display-3 fw-bold text-dark"> Hello! </h1>
+                    <h1 class="display-3 fw-bold text-dark">I'm <span id="typing-text" class="typing-text-font"></span><span class="cursor">&nbsp;</span></h1>
+                    <p class="lead text-muted my-4">Welcome to my professional space. Explore my journey, skills, and achievements.</p>
+                    <a href="#about" class="btn btn-lg shadow px-4 text-white"> About Me <i class="fas fa-arrow-down ms-2"></i></a>
+
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-5 text-center">
+
+                    <div class="profile-wrapper">
+
+                        <img src="images/AI_image.jpeg" class="profile-img" alt="Profile">
+
+                        <!-- Floating Tech Icons -->
+                        <div class="tech-icon dotnet">
+                            <i class="fa-brands fa-microsoft"></i>
+                            <span>.NET</span>
+                        </div>
+
+                        <div class="tech-icon sql">
+                            <i class="fa-solid fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+
+                        <div class="tech-icon powerbi">
+                            <i class="fa-solid fa-chart-column"></i>
+                            <span>Power BI</span>
+                        </div>
+
+                        <div class="tech-icon erp">
+                            <i class="fa-solid fa-gear"></i>
+                            <span>ERP</span>
+                        </div>
+
+                        <div class="tech-icon github">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
         </div>
     </header>
 
@@ -57,7 +107,7 @@
                 <!-- Irregular Profile Image Container -->
                 <div class="col-md-5 col-lg-3 text-center mb-4 mb-md-0">
                     <div class="profile-blob-wrapper mx-auto">
-                        <img src="images/profile_image.jpeg" alt="Profile Picture" class="profile-blob-img">
+                        <img src="images/profile_image.jpeg" alt="About Me Picture" class="profile-blob-img">
                     </div>
                 </div>
 
@@ -66,7 +116,7 @@
                     <!-- Dynamic Introduction Content from app.js -->
                 </div>
 
-                <!-- Personal Info Card Layout -->
+                <!-- Personal Info Card Layout       Change into Glassmorphism Card-->
                 <div class="col-12 col-lg-4">
                     <div class="p-4 rounded shadow-sm bg-light-card border">
                         <h3 class="h5 fw-bold mb-3 text-dark">Personal Info</h3>
@@ -125,8 +175,20 @@
         </div>
     </section>
 
+
+
+    <!-- Project section -->
+    <section id="projects" class="py-5  bg-light">
+        <div class="container py-4">
+            <h2 class="section-title mb-5">Projects</h2>
+
+            <div id="projects-container" class="projects-slider">
+            </div>
+        </div>
+    </section>
+
     <!-- Languages Section -->
-    <section id="languages" class="py-5 bg-light"> <!-- Added bg-light for visual separation -->
+    <section id="languages" class="py-5"> <!-- Added bg-light for visual separation -->
         <div class="container py-4">
             <h2 class="section-title mb-4">Languages</h2>
             <div id="languages-container" class="row row-cols-1 row-cols-md-2 g-4 gx-md-5">
@@ -135,7 +197,9 @@
         </div>
     </section>
 
-    <section id="achievements" class="py-5">
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-5 bg-light">
         <div class="container py-4">
             <div class="row g-5">
                 <div class="col-md-6">
@@ -152,6 +216,7 @@
         </div>
     </section>
 
+    <!-- Resume section -->
     <section id="resume" class="py-5 bg-dark text-white text-center">
         <div class="container py-5">
             <h2 class="fw-bold mb-3">Ready to see the full picture?</h2>

@@ -10,7 +10,7 @@ const profileData = {
     // Welcome block HTML markup string text
     aboutIntro: `
         <p class="lead text-dark">I have a background in Computer System Engineering and a passion for developing technology-driven solutions. I am always eager to learn and take on new challenges. My goal is to build impactful applications while continuously growing as an IT professional.</p>
-        <p class="text-muted">I thrive on software engineering, web development, APIs, and enterprise systems.</p>
+        <p class="text-muted">I thrive on software engineering, mobile development, APIs, and enterprise systems.</p>
     `,
     // Rows of your static physical metadata cards
     personalDetails: [
@@ -157,12 +157,150 @@ const languagesData = [
 ];
 
 const awardsData = [
-    { date: "March 2024", title: "First Prize in HND with GRADE- Distionction", institution: "Gusto College", desc: "" }
+    { date: "March 2024", title: "First Prize in HND", institution: "Gusto College", desc: "With Distinction in all 16 subjects" }
 ];
 
 const activitiesData = [
-    { date: "Jan 2026 - Present", title: "Community Open Source Contributor", institution: "Dev Group Collective", desc: "Routinely checking platform logic flaws, improving documentation standards, and hosting system tutorials for students." }
+    { date: "2026 - Present", title: "", institution: "Dev Group Collective", desc: "Routinely checking platform logic flaws, improving documentation standards, and hosting system tutorials for students." }
 ];
+
+const projectsdata = [
+{
+    title: "Buy List Management App",
+    image: "images/buy-list-app.png",
+    description: "A native Android shopping list application featuring cloud synchronization, secure authentication, image storage, and interactive user experiences.",
+
+    github: "https://github.com/MayMN12/Buy-List-App",
+
+    technologies: [
+        "Kotlin",
+        "Firebase Auth",
+        "Firestore",
+        "Firebase Storage"
+    ],
+
+    features: [
+        "Google & Email Authentication",
+        "Real-time Shopping List Sync",
+        "Image Upload & Storage",
+        "SMS List Sharing",
+        "Swipe Gestures & Shake Detection"
+    ]
+},
+
+{
+    title: "Portfolio Website",
+    image: "images/portfolio-website.png",
+
+    description: "A responsive personal portfolio website showcasing projects, technical skills, education, and professional experience.",
+
+    github: "https://github.com/MayMN12/portfolio",
+
+    technologies: [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "JavaScript"
+    ],
+
+    features: [
+        "Responsive Design",
+        "Dynamic Project Gallery",
+        "Interactive Navigation",
+        "Smooth Scrolling Effects",
+        "Professional Portfolio Showcase"
+    ]
+},
+
+{
+    title: "Future Residency Limited",
+    image: "images/future-residency.png",
+
+    description: "A modern real estate platform designed to showcase properties, services, and customer interactions through a responsive multi-page experience.",
+
+    github: "https://github.com/MayMN12/Future-Residency",
+
+    technologies: [
+        "HTML5",
+        "CSS3",
+        "Bootstrap 5",
+        "JavaScript"
+    ],
+
+    features: [
+        "Responsive Multi-Page Website",
+        "Sticky Navigation & Mobile Menu",
+        "Property & Service Showcase",
+        "User Authentication Pages",
+        "Contact & Payment Interfaces"
+    ]
+}
+];
+
+const projectsContainer =
+document.getElementById("projects-container");
+
+projectsdata.forEach(project => {
+
+    const techBadges =
+        project.technologies
+        .map(tech =>
+            `<span class="badge bg-info text-dark">${tech}</span>`
+        )
+        .join("");
+
+    const features =
+        project.features
+        .map(feature =>
+            `<li>${feature}</li>`
+        )
+        .join("");
+
+    const projectCard = `
+        <div class="project-card">
+
+            <img
+                src="${project.image}"
+                alt="${project.title}"
+                class="project-image"
+            >
+
+            <div class="project-content">
+
+                <h4 class="project-title">
+                    ${project.title}
+                </h4>
+
+                <p class="project-description">
+                    ${project.description}
+                </p>
+
+                <ul class="project-features">
+                    ${features}
+                </ul>
+
+                <div class="tech-badges">
+                    ${techBadges}
+                </div>
+
+                <a
+                    href="${project.github}"
+                    target="_blank"
+                    class="btn btn-dark project-btn"
+                >
+                    <i class="fab fa-github me-2"></i>
+                    View Source Code
+                </a>
+
+            </div>
+
+        </div>
+    `;
+
+    projectsContainer.innerHTML += projectCard;
+});
+
+
 
 
 // =========================================================================
